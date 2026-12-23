@@ -1,0 +1,11 @@
+{
+    "name": "plandalf/mautic-plandalf-bundle",
+    "type": "mautic-plugin",
+    "description": "Buy buttons, inline Checkouts and Deadline timers for Mautic landing pages",
+    "license": "GPL-3.0-or-later",
+    "authors": [{"name": "Plandalf", "homepage": "https://plandalf.com"}],
+    "keywords": ["mautic", "plugin", "checkout"],
+    "extra": {"install-directory-name": "MauticPlandalfBundle"},
+    "require": {"php": ">=8.2 <8.6", "ext-filter": "*", "mautic/core-lib": "^7.3"},
+    "autoload": {"psr-4": {"MauticPlugin\\MauticPlandalfBundle\\": ""}}
+}
